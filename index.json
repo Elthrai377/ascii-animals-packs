@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-turtle",
+      "name": "Sea turtle",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:26:38.296Z",
+      "sha256": "6faf18d295e424448d9f228f95134fbf2e79dcc2a5de18c6a928f041f01711c5"
+    },
+    {
+      "api": 1,
       "id": "rems-fireflies",
       "name": "Fireflies",
       "author": "Rems",
