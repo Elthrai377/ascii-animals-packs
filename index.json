@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-hummingbird",
+      "name": "Hummingbird",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:24:33.935Z",
+      "sha256": "a43a1c8777ff0f5cdcdab372020969fa8c81e0a3f135e16c6ceae42d197daa78"
+    },
+    {
+      "api": 1,
       "id": "rems-axolotl",
       "name": "Axolotl",
       "author": "Rems",
