@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-dragonflies",
+      "name": "Dragonfly",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:20:58.101Z",
+      "sha256": "a4320135c8340796f26629361c8d9140e9613f55cc1a7fd2cdc485ac697a9fa3"
+    },
+    {
+      "api": 1,
       "id": "rems-koi",
       "name": "Koi",
       "author": "Rems",
