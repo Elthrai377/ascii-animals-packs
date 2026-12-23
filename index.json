@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-seahorse",
+      "name": "Seahorse",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:26:00.306Z",
+      "sha256": "f6b965ae86d7974cd594d6b0d5e63fc03cc57c6c22e1c5b22801db5d81a13d1c"
+    },
+    {
+      "api": 1,
       "id": "rems-phoenix",
       "name": "Phoenix",
       "author": "Rems",
