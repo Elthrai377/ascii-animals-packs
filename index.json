@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "packs": [
+    {
+      "api": 1,
+      "id": "rems-jellyfish",
+      "name": "Jellyfish",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:18:40.675Z",
+      "sha256": "5f9f8f2921cd33c7befb0477c2da87f4eb846fc3270bdc46617c0ff2bcae6daf"
+    }
+  ]
+}
