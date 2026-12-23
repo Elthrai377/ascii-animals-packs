@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-axolotl",
+      "name": "Axolotl",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:24:14.827Z",
+      "sha256": "86ac366c0cbad880f8e40730829e1acc3dc0ce44af82a5a0ac237414b0f38298"
+    },
+    {
+      "api": 1,
       "id": "rems-manta",
       "name": "Manta",
       "author": "Rems",
