@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-shoal",
+      "name": "Fish",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:23:00.179Z",
+      "sha256": "b3ebb7e73b2c98cfb1e5c605ccbaf419d970962323fb89930badc75240bed61f"
+    },
+    {
+      "api": 1,
       "id": "rems-bats",
       "name": "Bat",
       "author": "Rems",
