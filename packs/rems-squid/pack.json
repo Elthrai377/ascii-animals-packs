@@ -1,0 +1,10 @@
+{
+  "api": 1,
+  "id": "rems-squid",
+  "name": "Giant squid",
+  "author": "Rems",
+  "version": "1",
+  "license": "MIT",
+  "entry": "pack.js",
+  "preview": "preview.webp"
+}

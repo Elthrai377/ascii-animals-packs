@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-squid",
+      "name": "Giant squid",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:24:56.096Z",
+      "sha256": "e7e5ef6998b88b1c555e920aaa925256dcadaa7838a35cbcc9e4816228213186"
+    },
+    {
+      "api": 1,
       "id": "rems-hummingbird",
       "name": "Hummingbird",
       "author": "Rems",
