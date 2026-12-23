@@ -2,6 +2,8 @@
 
 La galerie commune des fonds de nouvel onglet, pour tous les forks de l'extension [ASCII Animals](https://github.com/Elthrai377/Ascii-Animals-extension). Les fonds s'ajoutent tout seuls ici quand quelqu'un clique sur « Share mine » dans son extension.
 
+On ne partage que les animaux, leur décor et leurs animations. Les menus, les réglages et tout ce qui est personnel restent chez chacun.
+
 ## Brancher ton extension
 
 **1.** Ouvre Claude Code dans le dossier de ton extension et colle ça :
@@ -14,10 +16,10 @@ partagés, en suivant https://github.com/Elthrai377/ascii-animals-packs (README,
 
 **2.** Recharge l'extension avec ↻ dans `chrome://extensions` (ou `brave://extensions`), puis ouvre un nouvel onglet. Sur Firefox, il faut la version 154 ou plus, et ça se recharge dans `about:debugging`.
 
-**3.** Dans l'extension :
+**3.** Dans l'extension, ouvre le menu **Shared** :
 
-- **Shared backgrounds** : les fonds de tout le monde. Un clic pour en mettre un. Pour revenir, choisis un de tes animaux.
-- **Share mine** : publie l'animal affiché. Mets ton pseudo, et la clé du groupe la première fois. Repartager sous le même pseudo met ton fond à jour.
+- Clique sur un fond pour le mettre, et sur **Back to my animals** pour revenir. **Open the gallery** montre les aperçus en grand.
+- **Share mine** : publie l'animal affiché. Mets ton pseudo, et la clé du groupe la première fois. Même pseudo et même nom : ça remplace le précédent. Avec un autre nom, ça en ajoute un.
 
 Regarder et installer les fonds des autres ne demande aucune clé.
 
@@ -28,7 +30,7 @@ Demande-la à Rémi en privé. Colle-la seulement dans l'extension : pas à ton 
 ## Pour Claude
 
 1. Demande le dossier de l'extension si tu ne l'as pas. Si c'est un dépôt git, travaille dans une nouvelle branche `galerie` ; sinon, fais d'abord une copie de sauvegarde.
-2. Clone `https://github.com/Elthrai377/Ascii-Animals-extension` dans un dossier à part, sans le mélanger à celui de la personne. Le code à brancher est là-bas, pas ici.
+2. Clone `https://github.com/Elthrai377/Ascii-Animals-extension` dans un dossier à part, sans le mélanger à celui de la personne. Le code à brancher est là-bas, pas ici. N'en reprends que ce que `connect.mjs` copie : ni ses animaux, ni ses menus, ni ses widgets.
 3. Suis [`tools/packs/CONNECT.md`](https://github.com/Elthrai377/Ascii-Animals-extension/blob/main/tools/packs/CONNECT.md) de ce clone. Si le moteur a été renommé ou réécrit, adapte ce qu'il faut comme le guide l'explique.
 4. Ne change ni les animaux, ni les réglages, ni l'apparence de la personne. Garde `packs-host/pack-config.js` tel quel : c'est l'adresse de cette galerie.
 5. Vérifie que ses réglages personnels (prénom, favoris, widgets…) ne partent pas avec un fond partagé.
