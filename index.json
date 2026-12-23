@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-phoenix",
+      "name": "Phoenix",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:25:37.265Z",
+      "sha256": "e48b891e43a3f5d9aa85630584ae003a817dea4a5d6a3533a52feefe1de2171c"
+    },
+    {
+      "api": 1,
       "id": "rems-whale",
       "name": "Whale",
       "author": "Rems",
