@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-butterflies",
+      "name": "Butterfly",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:20:11.410Z",
+      "sha256": "e53365082183dd41ccd1023a40e6663b3895310da1ccc63a0d7c6e29f455dd75"
+    },
+    {
+      "api": 1,
       "id": "rems-jellyfish",
       "name": "Jellyfish",
       "author": "Rems",
