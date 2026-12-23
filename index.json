@@ -3,6 +3,15 @@
   "packs": [
     {
       "api": 1,
+      "id": "rems-bats",
+      "name": "Bat",
+      "author": "Rems",
+      "version": 1,
+      "updated": "2026-12-23T10:22:39.487Z",
+      "sha256": "124cb1e1340d273478ab1b28506b7f757fced339292c3717c6d5ba53d557bcc9"
+    },
+    {
+      "api": 1,
       "id": "rems-dragons",
       "name": "Dragon",
       "author": "Rems",
